@@ -1,4 +1,5 @@
 from time import perf_counter_ns, sleep
+
 import serial
 
 __all__ = ["ForceSensor", "Commands"]
