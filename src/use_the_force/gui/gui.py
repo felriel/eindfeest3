@@ -16,11 +16,11 @@ from use_the_force.gui.error_ui import Ui_errorWindow
 from use_the_force.gui.main_ui import Ui_MainWindow
 
 __all__ = [
+    "ErrorInterface",
+    "ForceSensorGUI",
     "UserInterface",
     "mainLogWorker",
     "saveToLog",
-    "ForceSensorGUI",
-    "ErrorInterface",
     "start",
 ]
 
