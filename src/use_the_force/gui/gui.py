@@ -16,11 +16,11 @@ from use_the_force.gui.error_ui import Ui_errorWindow
 from use_the_force.gui.main_ui import Ui_MainWindow
 
 __all__ = [
+    "ErrorInterface",
+    "ForceSensorGUI",
     "UserInterface",
     "mainLogWorker",
     "saveToLog",
-    "ForceSensorGUI",
-    "ErrorInterface",
     "start",
 ]
 
@@ -428,7 +428,7 @@ class UserInterface(QtWidgets.QMainWindow):
                 if len(devices) > 0:
                     self.ui.errorMessage = [
                         "Port not found",
-                        f"Port: {self.ui.setPortName.text().upper()} was not detected!",
+                        f"Port: {self.ui.setPortName.text()} was not detected!",
                         "Available ports:\n"
                         + "\n".join([port.device for port in list_ports.comports()]),
                     ]
@@ -436,7 +436,7 @@ class UserInterface(QtWidgets.QMainWindow):
                 else:
                     self.ui.errorMessage = [
                         "Port not found",
-                        f"Port: {self.ui.setPortName.text().upper()} was not detected!",
+                        f"Port: {self.ui.setPortName.text()} was not detected!",
                         "Available ports:\nNo ports found!",
                     ]
                     self.error()
