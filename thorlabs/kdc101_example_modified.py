@@ -8,9 +8,9 @@ It achieves control of the device via the Kinesis C API, interfaced with via cty
 and disconnects the device.
 
 """
-import time
 import os
 import sys
+import time
 from ctypes import *
 
 
