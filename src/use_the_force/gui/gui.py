@@ -428,7 +428,7 @@ class UserInterface(QtWidgets.QMainWindow):
                 if len(devices) > 0:
                     self.ui.errorMessage = [
                         "Port not found",
-                        f"Port: {self.ui.setPortName.text().upper()} was not detected!",
+                        f"Port: {self.ui.setPortName.text()} was not detected!",
                         "Available ports:\n"
                         + "\n".join([port.device for port in list_ports.comports()]),
                     ]
