@@ -19,3 +19,15 @@ First release with a changelog.
 - Fixed imports.
 - Fixed dependencies with version specifiers.
 - Cleaned up pyproject.toml.
+
+### [0.3.0]
+
+Cleaning up the git.
+
+### Added
+
+### Removed
+- Removed the folder with "Obsolete or unused features"
+- Removed the extra pyproject.toml within thorlabs\LoadCell_HX711_MVC
+
+### Fixed
