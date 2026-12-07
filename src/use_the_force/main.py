@@ -1,4 +1,4 @@
-from use_the_force import gui
+from use_the_force.View import gui
 
 
 def main():

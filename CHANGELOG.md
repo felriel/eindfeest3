@@ -28,6 +28,10 @@ Cleaning up the git.
 
 ### Removed
 - Removed the folder with "Obsolete or unused features"
-- Removed the extra pyproject.toml within thorlabs\LoadCell_HX711_MVC
+- Removed an example showcase file
+- Removed an unused init file under src/use_the_force (not the one inside gui)
+- Removed an unused plotting file under src/use_the_force
 
 ### Fixed
+- Fixed imports
+- Improved formatting
