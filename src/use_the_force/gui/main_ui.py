@@ -15,6 +15,7 @@ from PySide6.QtGui import (
 )
 from PySide6.QtWidgets import (
     QAbstractSpinBox,
+    QComboBox,
     QDoubleSpinBox,
     QFrame,
     QGroupBox,
@@ -26,7 +27,6 @@ from PySide6.QtWidgets import (
     QSpinBox,
     QToolBox,
     QWidget,
-    QComboBox,
 )
 
 

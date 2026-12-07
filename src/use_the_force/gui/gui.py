@@ -75,16 +75,6 @@ class UserInterface(QtWidgets.QMainWindow):
         self.ui.title_2.textChanged.connect(self.updatePlotMDMTitle)
         self.ui.setUnitDisplay.editingFinished.connect(self.updateUnitDisplay)
 
-        ###############
-        # Check Ports #
-        ###############
-        ports: list[str] = [port.device for port in list_ports.comports()]
-        if len(ports) > 0:
-            self.ui.setPortName.setCurrentText(ports[0])
-        else:
-            self.ui.setPortName.setCurrentText("No ports found")
-        del ports
-
         ###################
         # INITIALIZE VARS #
         ###################
