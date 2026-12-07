@@ -1,5 +1,5 @@
-from matplotlib import pyplot as plt
 import matplotlib
+from matplotlib import pyplot as plt
 
 # Use TkAgg backend for interactive plotting
 # TkAgg is way less laggy than the default Agg backend
