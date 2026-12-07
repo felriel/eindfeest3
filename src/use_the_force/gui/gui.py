@@ -80,9 +80,9 @@ class UserInterface(QtWidgets.QMainWindow):
         ###############
         ports: list[str] = [port.device for port in list_ports.comports()]
         if len(ports) > 0:
-            self.ui.setPortName.setText(ports[0])
+            self.ui.setPortName.setCurrentText(ports[0])
         else:
-            self.ui.setPortName.setText("No ports found")
+            self.ui.setPortName.setCurrentText("No ports found")
         del ports
 
         ###################

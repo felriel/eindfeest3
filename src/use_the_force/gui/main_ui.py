@@ -469,7 +469,7 @@ class Ui_MainWindow(object):
         self.labPortName.setText(
             QCoreApplication.translate("MainWindow", "Port Name", None)
         )
-        self.setPortName.setText(
+        self.setPortName.setCurrentText(
             QCoreApplication.translate("MainWindow", "No Port Found", None)
         )
         self.labGaugeValue.setText(
