@@ -75,16 +75,6 @@ class UserInterface(QtWidgets.QMainWindow):
         self.ui.title_2.textChanged.connect(self.updatePlotMDMTitle)
         self.ui.setUnitDisplay.editingFinished.connect(self.updateUnitDisplay)
 
-        ###############
-        # Check Ports #
-        ###############
-        ports: list[str] = [port.device for port in list_ports.comports()]
-        if len(ports) > 0:
-            self.ui.setPortName.setCurrentText(ports[0])
-        else:
-            self.ui.setPortName.setCurrentText("No ports found")
-        del ports
-
         ###################
         # INITIALIZE VARS #
         ###################
@@ -516,20 +506,19 @@ class UserInterface(QtWidgets.QMainWindow):
         :returns: Result of dialogue (button pressed), `True` for OK, `False` for Cancel
         :rtype: bool
         """
-        if len(self.ui.errorMessage) == 3:
-            if self.ui.errorMessage[2] == "[ERROR]: movement aborted, home to unlock":
-                if self.recording:
-                    self.recording = False
-                    self.ui.butRecord.setText("Start")
-                    self.enableElement(
-                        self.ui.butClear,
-                        self.ui.butFile,
-                        self.ui.butSave,
-                        self.ui.butSwitchManual,
-                    )
-                self.homed = False
-                self.enableElement(self.ui.butHome)
-                self.disableElement(self.ui.butRecord, self.ui.butMove)
+        if len(self.ui.errorMessage) == 3 and self.ui.errorMessage[2] == "[ERROR]: movement aborted, home to unlock":
+            if self.recording:
+                self.recording = False
+                self.ui.butRecord.setText("Start")
+                self.enableElement(
+                    self.ui.butClear,
+                    self.ui.butFile,
+                    self.ui.butSave,
+                    self.ui.butSwitchManual,
+                )
+            self.homed = False
+            self.enableElement(self.ui.butHome)
+            self.disableElement(self.ui.butRecord, self.ui.butMove)
 
         return bool(self.error_ui(*self.ui.errorMessage))
 
