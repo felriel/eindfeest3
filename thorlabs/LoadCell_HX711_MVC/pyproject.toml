@@ -23,7 +23,7 @@ dependencies = [
 # CLI = "loadcell_hx711_mvc.cli_LoadCell_HX711:cmd_group" # Type CLI + some subcommand into the terminal to execute ./src/loadcell_hx711_MVC/cli_LoadCell_HX711.py (and then the different functions indicate the available subcommands) -> Turns out not to be very useful for the way our experiment works -- This command is not used for the moment
 # CLI-Mjolnir = "loadcell_hx711_mvc.interactive_cli_LoadCell_HX711:main" # This command is not used for the moment
 # ObsoleteMjolnir = "loadcell_hx711_mvc.gui_LoadCell_HX711:main" # This is to launch the non-threaded gui. It's fine for making plots, but you can't see data appear live # This command is not used for the moment since we have moved to the fully threaded implementation
-Mjolnir = "loadcell_hx711_mvc.Threading_gui_LoadCell_HX711:main" # This version has implemented threading, meaning you can see data appear live
+Mjolnir = "LoadCell_hx711_mvc.Threading_gui_LoadCell_HX711:main" # This version has implemented threading, meaning you can see data appear live
 
 [build-system]
 requires = ["uv_build>=0.9.26,<0.10.0"]

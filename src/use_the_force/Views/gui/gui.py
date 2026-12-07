@@ -11,7 +11,7 @@ from PySide6.QtGui import QCloseEvent
 from serial.tools import list_ports  # type: ignore
 
 from use_the_force._logging import Logging
-from use_the_force.Models.forceSensor import ForceSensor
+from use_the_force.Controllers.forceSensor import ForceSensor
 from use_the_force.Views.gui.error_ui import Ui_errorWindow
 from use_the_force.Views.gui.main_ui import Ui_MainWindow
 
