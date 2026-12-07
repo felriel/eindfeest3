@@ -19,3 +19,7 @@ First release with a changelog.
 - Fixed imports.
 - Fixed dependencies with version specifiers.
 - Cleaned up pyproject.toml.
+
+## [0.2.1]
+
+### 
